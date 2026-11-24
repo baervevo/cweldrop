@@ -3,6 +3,7 @@ name = "cweldrop"
 version = "0.1.0"
 edition = "2021"
 description = "AirDrop-inspired terminal chat over LAN (mDNS + TCP)"
+license = "MIT"
 
 [dependencies]
 tokio = { version = "1.40", features = ["full"] }
